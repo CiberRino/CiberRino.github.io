@@ -1,0 +1,6 @@
+title: CiberRino
+description: Privacy policies for CiberRino games
+theme: jekyll-theme-primer
+exclude:
+  - README.md
+  - LICENSE
