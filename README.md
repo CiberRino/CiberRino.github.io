@@ -5,6 +5,7 @@ Public site: https://ciberrino.github.io/
 | Game | Policy |
 |---|---|
 | UNBOUND | https://ciberrino.github.io/unbound/privacy-policy/ |
+| Figthera | https://ciberrino.github.io/figthera/privacy-policy/ |
 
 ## Adding a game
 
@@ -23,5 +24,9 @@ Public site: https://ciberrino.github.io/
 Do not rename a published folder or permalink: store listings and released games link to it.
 
 ## UNBOUND
+
+The source of this policy is `docs/privacy-policy.md` in the game project. Update both together.
+
+## Figthera
 
 The source of this policy is `docs/privacy-policy.md` in the game project. Update both together.
