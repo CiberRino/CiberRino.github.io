@@ -6,6 +6,7 @@ Public site: https://ciberrino.github.io/
 |---|---|
 | UNBOUND | https://ciberrino.github.io/unbound/privacy-policy/ |
 | Figthera | https://ciberrino.github.io/figthera/privacy-policy/ |
+| Locked Night | https://ciberrino.github.io/locked-night/privacy-policy/ |
 
 ## Adding a game
 
@@ -28,5 +29,9 @@ Do not rename a published folder or permalink: store listings and released games
 The source of this policy is `docs/privacy-policy.md` in the game project. Update both together.
 
 ## Figthera
+
+The source of this policy is `docs/privacy-policy.md` in the game project. Update both together.
+
+## Locked Night
 
 The source of this policy is `docs/privacy-policy.md` in the game project. Update both together.
