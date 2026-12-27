@@ -5,7 +5,7 @@ permalink: /unbound/privacy-policy/
 
 # UNBOUND — Privacy Policy
 
-**Last updated: 5 December 2026**
+**Last updated: 24 December 2026**
 
 UNBOUND (package name: `com.ristudios.unbound`) is a mobile game developed and published by CiberRino ("we", "us", or "our").
 
@@ -23,6 +23,7 @@ UNBOUND does not directly collect personal information through its own servers. 
 UNBOUND stores gameplay progress locally on the user's device, including:
 
 - Coins, experience, and level.
+- The highest wave reached in Endless Survival.
 - Unlocked monsters.
 - Unlocked arenas.
 - A record of recent in-game purchases made with coins (no real money is involved).
