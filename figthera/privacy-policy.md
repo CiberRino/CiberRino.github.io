@@ -1,26 +1,26 @@
 ---
-title: Figthera Privacy Policy
+title: Fightera Privacy Policy
 permalink: /figthera/privacy-policy/
 ---
 
-# Figthera — Privacy Policy
+# Fightera — Privacy Policy
 
-**Last updated: 8 December 2026**
+**Last updated: 29 December 2026**
 
-Figthera is a mobile fighting game developed and published by CiberRino ("we", "us", or "our").
+Fightera is a mobile fighting game developed and published by CiberRino ("we", "us", or "our").
 
-This Privacy Policy explains how Figthera handles information, including information processed by third-party services integrated into the game.
+This Privacy Policy explains how Fightera handles information, including information processed by third-party services integrated into the game.
 
 **Developer:** CiberRino  
 **Contact:** ristudios371@gmail.com
 
 ## 1. Information We Collect
 
-Figthera does not collect personal information through its own servers. The game does not require users to create an account or sign in, and CiberRino does not operate servers for the game.
+Fightera does not collect personal information through its own servers. The game does not require users to create an account or sign in, and CiberRino does not operate servers for the game.
 
 **Locally stored game data**
 
-Figthera stores gameplay progress locally on the user's device, including:
+Fightera stores gameplay progress locally on the user's device, including:
 
 - Coins and gems.
 - Unlocked fighters, stages, and skins, and the equipped skin.
@@ -33,11 +33,11 @@ This information is stored in files in the game's private storage on the device.
 
 **Third-party data collection**
 
-Third-party services integrated into Figthera may automatically collect and process certain information, as explained below.
+Third-party services integrated into Fightera may automatically collect and process certain information, as explained below.
 
 ## 2. Advertising — Google AdMob
 
-Figthera uses Google AdMob, through the Google Mobile Ads SDK, to display advertisements.
+Fightera uses Google AdMob, through the Google Mobile Ads SDK, to display advertisements.
 
 The game may display:
 
@@ -63,7 +63,7 @@ For more information about Google's data practices:
 
 ## 3. In-App Purchases — Google Play Billing
 
-Figthera offers optional in-app purchases of gems with real money through Google Play Billing.
+Fightera offers optional in-app purchases of gems with real money through Google Play Billing.
 
 Payments are processed entirely by Google Play. CiberRino does not receive or store users' payment card details, billing address, or other payment information. The game receives only the information needed to deliver the purchase, such as the product identifier and a purchase token, which it keeps on the device to avoid crediting the same purchase twice.
 
@@ -71,7 +71,7 @@ Google handles payment information according to the [Google Payments Privacy Not
 
 ## 4. Permissions
 
-The Android version of Figthera uses the following permissions, some of which are added by the advertising and billing libraries:
+The Android version of Fightera uses the following permissions, some of which are added by the advertising and billing libraries:
 
 - `INTERNET`: Allows the game to connect to the internet to load advertisements and process purchases.
 - `ACCESS_NETWORK_STATE`: Allows the game to check network connectivity.
@@ -79,11 +79,11 @@ The Android version of Figthera uses the following permissions, some of which ar
 - `BILLING`: Allows the game to make purchases through Google Play.
 - `VIBRATE`: Used for vibration feedback during matches, which can be turned off in Settings.
 
-Figthera does not request permission to access the user's contacts, camera, microphone, location, photos, or personal files.
+Fightera does not request permission to access the user's contacts, camera, microphone, location, photos, or personal files.
 
 ## 5. Children's Privacy
 
-Figthera is not directed to children under the age of 13.
+Fightera is not directed to children under the age of 13.
 
 We do not knowingly collect personal information directly from children under 13. However, Google AdMob and Google Play may process device and advertising information as described in this Privacy Policy.
 
@@ -91,7 +91,7 @@ If you believe that a child under 13 has provided personal information directly 
 
 ## 6. Data Sharing and Third-Party Services
 
-CiberRino does not sell users' personal information. Figthera integrates the following Google services:
+CiberRino does not sell users' personal information. Fightera integrates the following Google services:
 
 - Google Mobile Ads SDK (AdMob), for displaying and measuring advertisements.
 - Google Play Billing, for processing in-app purchases.
@@ -108,11 +108,11 @@ CiberRino does not hold advertising or payment data on its own servers. Informat
 
 Users may have rights to access, correct, delete, or restrict the processing of their personal information depending on applicable privacy laws.
 
-Requests concerning information processed by Google should be directed to Google through its privacy controls. For privacy questions or requests concerning Figthera, contact ristudios371@gmail.com.
+Requests concerning information processed by Google should be directed to Google through its privacy controls. For privacy questions or requests concerning Fightera, contact ristudios371@gmail.com.
 
 ## 9. Changes to This Privacy Policy
 
-We may update this Privacy Policy from time to time to reflect changes in Figthera, its integrated services, or applicable legal requirements. Any changes will be published on this page, and the "Last updated" date will be revised accordingly.
+We may update this Privacy Policy from time to time to reflect changes in Fightera, its integrated services, or applicable legal requirements. Any changes will be published on this page, and the "Last updated" date will be revised accordingly.
 
 ## 10. Contact Information
 
